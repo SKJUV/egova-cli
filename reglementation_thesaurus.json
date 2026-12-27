@@ -1,0 +1,177 @@
+{
+  "cybersecurite_et_cybercriminalite": {
+    "libelle": "Cybersécurité, Protection des Systèmes d'Information et Cybercriminalité",
+    "documents_associes": [
+      "DOC-LOI-005",
+      "DOC-DEC-007",
+      "DOC-DEC-003",
+      "DOC-ARR-006",
+      "DOC-DEC-008"
+    ],
+    "concepts_cles": [
+      "audit de sécurité obligatoire",
+      "ANTIC",
+      "hacking",
+      "chiffrement",
+      "signature électronique",
+      "PKI",
+      "données personnelles"
+    ]
+  },
+  "interconnexion_et_degroupage": {
+    "libelle": "Interconnexion des Réseaux et Dégroupage de la Boucle Locale",
+    "documents_associes": [
+      "DOC-LOI-007",
+      "DOC-ARR-007",
+      "DOC-DECIS-003",
+      "DOC-REC-001"
+    ],
+    "concepts_cles": [
+      "boucle locale",
+      "dégroupage total",
+      "colocalisation",
+      "points d'interconnexion",
+      "catalogue d'interconnexion",
+      "Camtel"
+    ]
+  },
+  "infrastructures_passives_et_pylones": {
+    "libelle": "Gestion et Partage des Infrastructures Passives (Tours, Pylônes, Énergie)",
+    "documents_associes": [
+      "DOC-DECIS-006",
+      "DOC-DECIS-002",
+      "DOC-DEC-002",
+      "DOC-LOI-007"
+    ],
+    "concepts_cles": [
+      "IHS Towers",
+      "AMN",
+      "TowerCo",
+      "pylônes",
+      "colocalisation passive",
+      "SLA énergétique",
+      "tarifs de gros"
+    ]
+  },
+  "itinerance_nationale": {
+    "libelle": "Itinérance Nationale sur Réseaux Mobiles (Roaming National)",
+    "documents_associes": [
+      "DOC-DECIS-003",
+      "DOC-LOI-007",
+      "DOC-LOI-002"
+    ],
+    "concepts_cles": [
+      "National Roaming",
+      "zones blanches",
+      "opérateur hôte",
+      "opérateur demandeur",
+      "tarification de gros",
+      "continuité d'appel"
+    ]
+  },
+  "frequences_et_rayonnements": {
+    "libelle": "Spectre Hertzien, Fréquences Radioélectriques et Rayonnements",
+    "documents_associes": [
+      "DOC-DEC-004",
+      "DOC-DEC-002",
+      "DOC-DIR-002",
+      "DOC-ARR-008"
+    ],
+    "concepts_cles": [
+      "assignation de fréquences",
+      "brouillages préjudiciables",
+      "seuils d'exposition",
+      "ICNIRP",
+      "antennes",
+      "stations de base"
+    ]
+  },
+  "homologation_et_terminaux": {
+    "libelle": "Homologation des Équipements Terminaux et Installations Radioélectriques",
+    "documents_associes": [
+      "DOC-ARR-005",
+      "DOC-DEC-001",
+      "DOC-ARR-008"
+    ],
+    "concepts_cles": [
+      "certificat d'homologation",
+      "équipements terminaux",
+      "IMEI",
+      "conformité CEM",
+      "douanes",
+      "laboratoires agréés"
+    ]
+  },
+  "protection_des_consommateurs_et_tarifs": {
+    "libelle": "Protection des Consommateurs, Transparence Tarifaire et Qualité de Service",
+    "documents_associes": [
+      "DOC-LOI-001",
+      "DOC-DIR-001",
+      "DOC-DECIS-004",
+      "DOC-DECIS-008",
+      "DOC-LOI-007"
+    ],
+    "concepts_cles": [
+      "cartes de couverture",
+      "messagerie vocale",
+      "clauses abusives",
+      "facturation détaillée",
+      "QoS",
+      "drive tests"
+    ]
+  },
+  "tarifs_redevances_et_financement_regulation": {
+    "libelle": "Droits d'Entrée, Redevances d'Assignation et Financement de l'ART",
+    "documents_associes": [
+      "DOC-ARR-008",
+      "DOC-DECIS-001",
+      "DOC-REC-001",
+      "DOC-LOI-007"
+    ],
+    "concepts_cles": [
+      "service universel (2%)",
+      "redevance de numérotation",
+      "redevance de fréquences",
+      "frais de dossier",
+      "ART",
+      "MINFI"
+    ]
+  },
+  "identification_abonnés_et_cartes_sim": {
+    "libelle": "Identification des Abonnés Télécoms et Gestion des Cartes SIM",
+    "documents_associes": [
+      "DOC-DEC-001",
+      "DOC-DECIS-007",
+      "DOC-LOI-002"
+    ],
+    "concepts_cles": [
+      "pièce d'identité",
+      "carte SIM",
+      "flottes M2M",
+      "dérogation",
+      "sécurité nationale",
+      "désactivation"
+    ]
+  },
+  "gouvernance_art_minpostel_antic": {
+    "libelle": "Cadre Organique et Gouvernance des Institutions du Numérique",
+    "documents_associes": [
+      "DOC-DEC-009",
+      "DOC-DEC-010",
+      "DOC-ARR-001",
+      "DOC-ARR-002",
+      "DOC-ARR-003",
+      "DOC-ARR-004",
+      "DOC-REC-001"
+    ],
+    "concepts_cles": [
+      "ART",
+      "MINPOSTEL",
+      "ANTIC",
+      "Conseil d'Administration",
+      "classification catégorie 1",
+      "E-government",
+      "tutelle"
+    ]
+  }
+}
