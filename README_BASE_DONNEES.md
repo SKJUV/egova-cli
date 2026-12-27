@@ -10,11 +10,11 @@ Elle a été générée après extraction textuelle double passe (flux numériqu
 
 | Fichier | Taille | Description & Cas d'Usage |
 | :--- | :--- | :--- |
-| **[`base_de_donnees_reglementation.json`](file:///home/skjuve/Documents/egova/base_de_donnees_reglementation.json)** | ~500 Ko | **Base de données principale complète** : métadonnées, 43 documents avec analyses et articles, textes juridiques unifiés, thésaurus thématique et glossaire légal. |
-| **[`reglementation_documents.json`](file:///home/skjuve/Documents/egova/reglementation_documents.json)** | ~460 Ko | **Table des 43 documents** prête pour l'ingestion dans MongoDB, PostgreSQL (`jsonb`), Elasticsearch ou OpenSearch. |
-| **[`reglementation_articles_index.json`](file:///home/skjuve/Documents/egova/reglementation_articles_index.json)** | ~590 Ko | **Index granulaire des 836 articles** découpés individuellement, optimisé pour les pipelines RAG (Retrieval-Augmented Generation), la recherche sémantique et les embeddings vectoriels. |
-| **[`reglementation_thesaurus.json`](file:///home/skjuve/Documents/egova/reglementation_thesaurus.json)** | ~4 Ko | **Index thématique inversé** reliant les 10 grands domaines réglementaires aux identifiants de documents et mots-clés. |
-| **[`recherche_reglementation.py`](file:///home/skjuve/Documents/egova/recherche_reglementation.py)** | CLI Python | **Outil de requête interactif** en ligne de commande pour chercher par mot-clé, article, thème, autorité ou afficher les statistiques. |
+| **[`base_de_donnees_reglementation.json`](egova_cli/data/base_de_donnees_reglementation.json)** | ~500 Ko | **Base de données principale complète** : métadonnées, 43 documents avec analyses et articles, textes juridiques unifiés, thésaurus thématique et glossaire légal. |
+| **[`reglementation_documents.json`](egova_cli/data/reglementation_documents.json)** | ~460 Ko | **Table des 43 documents** prête pour l'ingestion dans MongoDB, PostgreSQL (`jsonb`), Elasticsearch ou OpenSearch. |
+| **[`reglementation_articles_index.json`](egova_cli/data/reglementation_articles_index.json)** | ~590 Ko | **Index granulaire des 836 articles** découpés individuellement, optimisé pour les pipelines RAG (Retrieval-Augmented Generation), la recherche sémantique et les embeddings vectoriels. |
+| **[`reglementation_thesaurus.json`](egova_cli/data/reglementation_thesaurus.json)** | ~4 Ko | **Index thématique inversé** reliant les 10 grands domaines réglementaires aux identifiants de documents et mots-clés. |
+| **[`recherche_reglementation.py`](recherche_reglementation.py)** | CLI Python | **Outil de requête interactif** en ligne de commande pour chercher par mot-clé, article, thème, autorité ou afficher les statistiques. |
 
 ---
 

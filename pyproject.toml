@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "egova-cli"
-version = "1.0.0"
+version = "1.0.1"
 description = "CLI search engine and structured JSON dataset for Cameroon ICT & telecoms regulations (43 legal texts, 836 indexed articles)."
 readme = "README.md"
 license = { text = "MIT" }
@@ -20,7 +20,10 @@ Homepage = "https://github.com/SKJUV/egova-cli"
 Repository = "https://github.com/SKJUV/egova-cli"
 
 [project.scripts]
-egova = "recherche_reglementation:main"
+egova = "egova_cli.cli:main"
 
-[tool.setuptools]
-py-modules = ["recherche_reglementation"]
+[tool.setuptools.packages.find]
+include = ["egova_cli*"]
+
+[tool.setuptools.package-data]
+egova_cli = ["data/*.json"]
